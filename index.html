@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container  py-5 w-75 mx-auto text-center">
+    <h1 class="text-center mb-5 ">Bookmarker</h1>
+<div class=" linee mb-3  "></div>
+<div class="bookmark d-flex justify-content-center align-items-center">
+    <i class="fa-solid fa-bookmark fa-lg text-success"></i>
+    <h2 class="text-center text-success px-3 ">Bookmark your favorite sites </h2>
+    <i class="fa-solid fa-bookmark fa-lg text-success"></i>
+</div>
+<div class="mb-3">
+    <label for="bookName" class="form-label">Site Name</label>
+    <input oninput="siteNameValidation()" type="text" class="form-control" id="bookName" placeholder="Bookrmark Name" >
+  </div>
+<div class="mb-3">
+    <label for="siteAdd" class="form-label">Site URL</label>
+    <input oninput="siteAddValidation()" type="text" class="form-control" id="siteAdd" placeholder="Website URL Name">
+  </div>
+
+<div class="btn btn-danger px-5 mx-md-auto mb-3 " id="submitButton"  onclick="addSite()">Submit</div>
+<div class="btn btn-danger px-5 mx-md-auto mb-3 d-none " id="updateButton" onclick="updateSite()">Update Site</div>
+<div class=" linee mb-3  "></div>
+<div class="mb-3">
+
+  <input oninput="searchForSite()" type="text" class="form-control" id="searchSite" placeholder="Search for Site">
+</div>
+<div class="btn btn-warning d-none" id="noMatch">No match found</div>
+<table class="table">
+    <thead>
+      <tr>
+        <th scope="col">INDEX</th>
+        <th scope="col">Website Name</th>
+        <th scope="col">Vist</th>
+        <th scope="col">Delete</th>
+        <th scope="col">Update</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"  >
+       
+    </tbody>
+ 
+  </table>
+</div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
